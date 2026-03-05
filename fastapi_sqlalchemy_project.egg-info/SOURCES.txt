@@ -1,0 +1,12 @@
+Readme.md
+pyproject.toml
+app/__init__.py
+app/crud.py
+app/database.py
+app/main.py
+app/models.py
+app/schemas.py
+fastapi_sqlalchemy_project.egg-info/PKG-INFO
+fastapi_sqlalchemy_project.egg-info/SOURCES.txt
+fastapi_sqlalchemy_project.egg-info/dependency_links.txt
+fastapi_sqlalchemy_project.egg-info/top_level.txt
